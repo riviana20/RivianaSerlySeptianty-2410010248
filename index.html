@@ -1,60 +1,133 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Halaman Web Pertamaku</title>
+    <title>Personal Website | Riviana Serly Septianty</title>
     <style>
+        /* Menggunakan font Google Fonts agar lebih cantik */
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
-            color: #333;
+            font-family: 'Poppins', sans-serif;
+            /* Background gradasi warna pink pastel yang lembut */
+            background: linear-gradient(135deg, #ffe3ec 0%, #ffb3c6 100%);
+            color: #4a4a4a;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
-            margin: 0;
+            min-height: 100vh;
+            padding: 20px;
         }
 
-        .container {
+        .card {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(10px); /* Efek kaca transparan modern */
+            -webkit-backdrop-filter: blur(10px);
+            padding: 40px 30px;
+            border-radius: 20px;
             text-align: center;
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 450px;
+            width: 100%;
+            box-shadow: 0 10px 30px rgba(255, 143, 171, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transition: transform 0.3s ease;
         }
 
-        button {
-            background-color: #007BFF;
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Avatar lingkaran dengan inisial nama */
+        .avatar {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, #ff8fa3, #ff4d6d);
+            color: white;
+            font-size: 32px;
+            font-weight: 600;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            margin: 0 auto 20px auto;
+            box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #c9184a;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 15px;
+            color: #5c5c5c;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #ff758f, #ff4d6d);
             color: white;
             border: none;
-            padding: 10px 20px;
-            border-radius: 5px;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 15px;
             cursor: pointer;
-            font-size: 16px;
+            box-shadow: 0 5px 15px rgba(255, 117, 143, 0.4);
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-decoration: none;
         }
 
-        button:hover {
-            background-color: #0056b3;
+        .btn:hover {
+            background: linear-gradient(135deg, #ff4d6d, #c9184a);
+            box-shadow: 0 8px 20px rgba(255, 77, 109, 0.6);
+            transform: scale(1.05);
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #a3a3a3;
         }
     </style>
 </head>
-
 <body>
 
-    <div class="container">
-        <h1>Halo, Dunia!</h1>
-        <p>Ini adalah halaman web `index.html` sederhana milikku.</p>
-        <button onclick="sapaan()">Klik Saya</button>
+    <div class="card">
+        <!-- Avatar/Foto Profil Sementara (Inisial Nama) -->
+        <div class="avatar">RS</div>
+        
+        <!-- Nama Kamu -->
+        <h1>Riviana Serly Septianty</h1>
+        
+        <p>Selamat datang di ruang kreatif digital milikku. Senang bisa berbagi hal-hal indah dan menginspirasi bersamamu di sini.</p>
+        
+        <!-- Tombol Interaktif -->
+        <button class="btn" onclick="tampilkanPesan()">Kunjungi Profil</button>
+        
+        <div class="footer">
+            &copy; 2026 Riviana Serly. All Rights Reserved.
+        </div>
     </div>
 
+    <!-- JavaScript untuk efek interaksi popup sapaan -->
     <script>
-        function sapaan() {
-            alert('Halo! Terima kasih sudah berkunjung.');
+        function tampilkanPesan() {
+            alert('Halo Kak Riviana Serly Septianty! Halaman ini siap kamu kembangkan lebih lanjut. ✨💖');
         }
     </script>
 
 </body>
-
 </html>
